@@ -42,8 +42,8 @@ CommandInitBuilder cbuilder = new CommandInitBuilder()
     .preferences(new CommandPreferences()),
 //Here you need to define all of your command classes
     .commands(
-        new Hello,
-        new TestCommand
+        new Hello(),
+        new TestCommand()
      );
  
 
