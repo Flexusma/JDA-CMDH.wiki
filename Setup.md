@@ -2,15 +2,11 @@
 
 Add this to your <dependencies> block:
 
-`  <dependency>`
-
-    `<groupId>de.flexusma</groupId>`
-
-    `<artifactId>JDA-CMDH</artifactId>`
-
-    `<version>LATEST(please see the latest version number in the packages section of this repo)</version>`
-
-  `</dependency>`
+  <dependency>
+    <groupId>de.flexusma</groupId>
+    <artifactId>JDA-CMDH</artifactId>
+    <version>LATEST(please see the latest version number in the packages section of this repo)</version>
+  </dependency>
 
 
 # Without A Dependency Manager
