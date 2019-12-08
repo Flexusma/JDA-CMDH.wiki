@@ -9,7 +9,8 @@ If you want to find out more, please see the setup page.
 If you use a dependency manager, you can take a look at one of those pages:
 
 [Maven Setup](https://github.com/Flexusma/JDA-CMDH/wiki/Setup#setup-using-maven)
-[Library Setup](https://github.com/Flexusma/JDA-CMDH/wiki/Setup)
+
+[Library Setup](https://github.com/Flexusma/JDA-CMDH/wiki/Setup#without-a-dependency-manager)
 
 If you do not use a dependency manager, you may also download the JAVA library from the releases page of this repository.
 
