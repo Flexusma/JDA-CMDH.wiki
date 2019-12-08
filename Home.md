@@ -1,5 +1,5 @@
 Welcome to the JDA-CMDH wiki!
-
+![JDA-CMDHLOGO](https://flexusma.de/wp-content/uploads/2019/12/logo_transparent.png)
 # JDA-CMDH 
 is a private project of mine that I created because I was missing some functionality in JDA-Utilities (For example changing the prefix after the first initialization). This library is provided as an add on to JDA, to include additional functionality.
 
