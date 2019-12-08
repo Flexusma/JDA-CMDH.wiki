@@ -1,12 +1,12 @@
 # Setup Using Maven
 
-Add this to your <dependencies> block:
+Add this to your `<dependencies>` block:
 
-  <dependency>
+  `<dependency>
     <groupId>de.flexusma</groupId>
     <artifactId>JDA-CMDH</artifactId>
     <version>LATEST(please see the latest version number in the packages section of this repo)</version>
-  </dependency>
+  </dependency>`
 
 
 # Without A Dependency Manager
