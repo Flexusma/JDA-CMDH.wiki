@@ -29,23 +29,31 @@ public class ExampleCmd extends Command
 The CommandListener is a suite and framework for easy creation and implementation of Commands.
 
 ### Building a CommandListener
+
+Firt build the CommandInitBuilder with all required attributes:
+
+```java
+CommandInitBuilder cbuilder = new CommandInitBuilder()
+//This is the minimal level of logged events to be displayed. Can be INFO, WARN, DEBUG, ERROR.
+    .logLevel(LogType.WARN),
+//This is the Database initialization, currently using mysql
+    .database(new Database("jdbc:mysql://mydomain.com/mydatabase"","MyDatabaseUsername","MyDatabasePassword")),
+//Preferences for the CommandListener instance (contains prefix, etc.) The default prefix is "!"
+    .preferences(new CommandPreferences()),
+//Here you need to define all of your command classes
+    .commands(
+        new Hello,
+        new TestCommand
+     );
+ 
+
+```
+
 A CommandListener is added to the JDABuilder as a Listener.
 
 ```java
 JDABuilder jdaBuilder = new JDABuilder(AccountType.BOT).addEventListener(
-    new CommandListener(
-        //This is the minimal level of logged events to be displayed. Can be INFO, WARN, DEBUG, ERROR.
-        LogType.WARN,
-        //boolean, if you use a database !NOT IMPLEMENTED YET, USE FALSE!
-        false,
-        //Preferences for the CommandListener instance (contains prefix, etc.) The default prefix is "!"
-        new Preferences(),
-        //Here you need to define all of your command classes
-        new IntiCommands(
-            new Hello,
-            new TestCommand
-        )
-    )
+    cbuilder.build();
 );
 //After this, all the command related stuff will be handled by CommandClient. 
 //You can always access the Bot via its @mention!
