@@ -52,9 +52,27 @@ CommandInitBuilder cbuilder = new CommandInitBuilder()
 A CommandListener is added to the JDABuilder as a Listener.
 
 ```java
-JDABuilder jdaBuilder = new JDABuilder(AccountType.BOT).addEventListener(
-    cbuilder.build();
-);
+JDABuilder jdaBuilder = new JDABuilder(AccountType.BOT)
+.addEventListener(cbuilder.build());
+//After this, all the command related stuff will be handled by CommandClient. 
+//You can always access the Bot via its @mention!
+```
+
+If you want more functionality, you can still override normal JDA events, simply by not calling .build() and changing the following:
+```java
+       CommandListener cmdListener = new CommandListener(cmdBuilder){
+            @Override
+            public void onWantedEvent(@Nonnull WantedEvent event) {
+                super.onWantedEvent(event);
+            }
+        };
+```
+
+and then buildinng JDA with:
+
+```java
+JDABuilder jdaBuilder = new JDABuilder(AccountType.BOT)
+.addEventListener(cmdListener);
 //After this, all the command related stuff will be handled by CommandClient. 
 //You can always access the Bot via its @mention!
 ```
