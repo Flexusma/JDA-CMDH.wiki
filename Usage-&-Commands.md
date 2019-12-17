@@ -37,7 +37,7 @@ CommandInitBuilder cbuilder = new CommandInitBuilder()
 //This is the minimal level of logged events to be displayed. Can be INFO, WARN, DEBUG, ERROR.
     .logLevel(LogType.WARN),
 //This is the Database initialization, currently using mysql
-    .database(new Database("jdbc:mysql://mydomain.com/mydatabase"","MyDatabaseUsername","MyDatabasePassword")),
+    .database(new Database("jdbc:mysql://mydomain.com/mydatabase","MyDatabaseUsername","MyDatabasePassword")),
 //Preferences for the CommandListener instance (contains prefix, etc.) The default prefix is "!"
     .preferences(new CommandPreferences()),
 //Here you need to define all of your command classes
