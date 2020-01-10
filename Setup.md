@@ -1,5 +1,14 @@
 # Setup Using Maven
 
+Add this to your `<repositories>` block:
+```xml
+        <repository>
+            <id>github</id>
+            <name>GitHub OWNER Apache Maven Packages</name>
+            <url>https://maven.pkg.github.com/flexusma/JDA-CMDH</url>
+        </repository>
+```
+
 Add this to your `<dependencies>` block:
 
 ```xml
