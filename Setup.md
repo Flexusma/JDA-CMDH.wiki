@@ -4,7 +4,7 @@ Add this to your `<dependencies>` block:
 
 ```xml
 <dependency>
-  <groupId>de.flexusma</groupId>
+  <groupId>com.github.flexusma</groupId>
   <artifactId>JDA-CMDH</artifactId>
   <version>1.0.1</version>
 </dependency>
