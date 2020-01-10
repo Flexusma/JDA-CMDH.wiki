@@ -13,7 +13,7 @@ Add this to your `<dependencies>` block:
 
 ```xml
 <dependency>
-  <groupId>com.github.flexusma</groupId>
+  <groupId>de.flexusma</groupId>
   <artifactId>JDA-CMDH</artifactId>
   <version>1.0.1</version>
 </dependency>
