@@ -2,21 +2,24 @@
 
 Add this to your `<repositories>` block:
 ```xml
-        <repository>
-            <id>github</id>
-            <name>GitHub OWNER Apache Maven Packages</name>
-            <url>https://maven.pkg.github.com/flexusma/JDA-CMDH</url>
-        </repository>
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
 ```
 
-Add this to your `<dependencies>` block:
+Add this to your `<dependencies>` block and replace version with the newest version number:
+
+VERSION: [![](https://jitpack.io/v/Flexusma/JDA-CMDH.svg)](https://jitpack.io/#Flexusma/JDA-CMDH)
 
 ```xml
-<dependency>
-  <groupId>de.flexusma</groupId>
-  <artifactId>JDA-CMDH</artifactId>
-  <version>1.0.1</version>
-</dependency>
+	<dependency>
+	    <groupId>com.github.Flexusma</groupId>
+	    <artifactId>JDA-CMDH</artifactId>
+	    <version>VERSION</version>
+	</dependency>
 ```
 
 
