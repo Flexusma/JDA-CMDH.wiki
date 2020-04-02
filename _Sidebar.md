@@ -7,5 +7,5 @@
     * [Command Implementation](https://github.com/Flexusma/JDA-CMDH/wiki/Usage-&-Commands#commands-in-jda-cmdh-are-very-similar-to-those-of-jda-utilities)
     * [CommandListener Usage](https://github.com/Flexusma/JDA-CMDH/wiki/Usage-&-Commands#the-commandlistener)
 
-* **Advanced Info:**
+**Advanced Info:**
 * [Inititalizing JDA-CMDH](https://github.com/Flexusma/JDA-CMDH/wiki/Inititalizing-JDA-CMDH)
